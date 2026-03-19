@@ -53,6 +53,9 @@ backend/data/*.csv
 # Excluir archivos CSV de datos
 *.csv
 
+# Excluir directorio de documentación
+docs/
+
 # Excluir archivos de texto con datos
 identificador_hospitales.txt
 identificador_servicios.txt
