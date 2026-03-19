@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Datos de la aplicación (según docs/BULK_IMPORT_DATOS.md)
+# Excluir archivos Excel de datos
+backend/data/*.xlsx
+backend/data/*.xls
+backend/data/*.csv
+*.xlsx
+*.xls
+
+# Excluir archivos CSV de datos
+*.csv
+
+# Excluir archivos de texto con datos
+identificador_hospitales.txt
+identificador_servicios.txt
+
+# Excluir ediciones SNOMED CT extraídas
+backend/sct_editions/**
+
+# Excluir backups de base de datos
+backups/**
+*.sql
+*.dump
+
+# Excluir archivos de planificación temporal
+plan.md
+
+# Logs
+*.log
+logs/
+
+# Archivos temporales
+*.tmp
+*.temp
+.cache/
